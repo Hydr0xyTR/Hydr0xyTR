@@ -1,3 +1,6 @@
+<p align="center">
+  <img src="banner.png" width="100%" alt="Hydr0xy Banner">
+</p>
 # Hey, I'm Hydr0xy 👋
 
 ### Software Developer | Creative Technologist
