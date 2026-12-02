@@ -1,16 +1,29 @@
-## Hi there 👋
+# Hey, I'm Hydr0xy 👋
 
-<!--
-**Hydr0xyTR/Hydr0xyTR** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Software Developer | Creative Technologist
 
-Here are some ideas to get you started:
+I enjoy building software, exploring new technologies and turning ideas into reality.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### ⚡ About Me
+
+- 💻 Interested in software development and technology.
+- 🛠️ Building creative tools and applications.
+- 🚀 Always learning and exploring new things.
+- 🎯 Focused on creating useful projects.
+
+### 🧰 Technologies & Tools
+
+<!-- Add your technology badges here -->
+
+### 📌 Featured Projects
+
+Coming soon...
+
+---
+
+### 📊 GitHub Activity
+
+Thanks for visiting my profile!
+
