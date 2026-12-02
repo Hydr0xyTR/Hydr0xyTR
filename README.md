@@ -1,6 +1,4 @@
-<p align="center">
-  <img src="./banner.png" width="100%" alt="Hydr0xy">
-</p>
+![Hydr0xy Banner](./banner.png)
 
 # Hey, I'm Hydr0xy 👋
 
